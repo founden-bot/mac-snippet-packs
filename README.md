@@ -36,6 +36,9 @@ Convert your own snippet exports between Raycast, Alfred, Espanso, TextExpander,
 - [Sync Raycast snippets across Macs without $96/yr Raycast Pro](https://slashtype.co/raycast-cloud-sync-alternative?utm_source=github-packs)
 - [Mac text expander for Terminal, SSH & Screen Sharing](https://slashtype.co/terminal-and-ssh-snippets-mac?utm_source=github-packs)
 - [Native notarized Espanso GUI alternative for macOS](https://slashtype.co/espanso-mac-gui-alternative?utm_source=github-packs)
+- [One coding & AI prompt snippet expander for Cursor, VS Code, Xcode & Terminal](https://slashtype.co/cursor-vscode-xcode-snippets-mac?utm_source=github-packs)
+- [Personal canned replies & text expansion for Slack on Mac](https://slashtype.co/slack-text-expander-mac?utm_source=github-packs)
+- [Native AutoHotkey hotstrings alternative for macOS](https://slashtype.co/autohotkey-text-expander-mac?utm_source=github-packs)
 
 ## Sync these snippets across every Mac
 
