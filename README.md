@@ -1,8 +1,8 @@
-# Free Mac Text Snippet Starter Packs (180 Shortcuts)
+# Free Mac Text Snippet Starter Packs (232 Shortcuts)
 
-14 ready-to-import workflow snippet packs for macOS text expanders: **Raycast**, **Alfred**, **Espanso**, **TextExpander**, **aText**, and **[Slashtype](https://slashtype.co/?utm_source=github-packs)**.
+18 ready-to-import workflow snippet packs for macOS text expanders: **Raycast**, **Alfred**, **Espanso**, **TextExpander**, **aText**, and **[Slashtype](https://slashtype.co/?utm_source=github-packs)**.
 
-Every pack is free to download in open formats (Raycast JSON, Espanso YAML, and TextExpander/aText CSV), or import into a cloud-synced Mac library in one click.
+Every pack is free to download in open formats (Alfred `.alfredsnippets`, Raycast JSON, Espanso YAML, and TextExpander/aText CSV), or import into a cloud-synced Mac library in one click.
 
 ## Included Packs
 
@@ -22,8 +22,20 @@ Every pack is free to download in open formats (Raycast JSON, Espanso YAML, and 
 | [Customer Success](https://slashtype.co/snippet-packs/customer-success?utm_source=github-packs) | 12 | `/cswel` `/cs30` `/qbr` `/ren60` | [Alfred](alfred/customer-success.alfredsnippets) · [JSON](raycast/customer-success.json) · [YAML](espanso/customer-success.yml) · [CSV](csv/customer-success.csv) · [1-click import](https://slashtype.co/app/import?pack=customer-success&utm_source=github-packs) |
 | [Educators & Grading](https://slashtype.co/snippet-packs/educators-grading?utm_source=github-packs) | 12 | `/fbthesis` `/fbcite` `/fbstruct` `/fbgreat` | [Alfred](alfred/educators-grading.alfredsnippets) · [JSON](raycast/educators-grading.json) · [YAML](espanso/educators-grading.yml) · [CSV](csv/educators-grading.csv) · [1-click import](https://slashtype.co/app/import?pack=educators-grading&utm_source=github-packs) |
 | [E-commerce & Shopify](https://slashtype.co/snippet-packs/ecommerce-support?utm_source=github-packs) | 12 | `/wismo` `/shipdel` `/return` `/damaged` | [Alfred](alfred/ecommerce-support.alfredsnippets) · [JSON](raycast/ecommerce-support.json) · [YAML](espanso/ecommerce-support.yml) · [CSV](csv/ecommerce-support.csv) · [1-click import](https://slashtype.co/app/import?pack=ecommerce-support&utm_source=github-packs) |
+| [AI Prompts & Code Review](https://slashtype.co/snippet-packs/ai-prompts-claude-chatgpt?utm_source=github-packs) | 13 | `/review` `/bugfix` `/refactor` `/tests` | [Alfred](alfred/ai-prompts-claude-chatgpt.alfredsnippets) · [JSON](raycast/ai-prompts-claude-chatgpt.json) · [YAML](espanso/ai-prompts-claude-chatgpt.yml) · [CSV](csv/ai-prompts-claude-chatgpt.csv) · [1-click import](https://slashtype.co/app/import?pack=ai-prompts-claude-chatgpt&utm_source=github-packs) |
+| [DevOps, K8s & Docker](https://slashtype.co/snippet-packs/devops-kubernetes-docker?utm_source=github-packs) | 13 | `/kpods` `/klogs` `/kexec` `/dclean` | [Alfred](alfred/devops-kubernetes-docker.alfredsnippets) · [JSON](raycast/devops-kubernetes-docker.json) · [YAML](espanso/devops-kubernetes-docker.yml) · [CSV](csv/devops-kubernetes-docker.csv) · [1-click import](https://slashtype.co/app/import?pack=devops-kubernetes-docker&utm_source=github-packs) |
+| [IT Helpdesk & Mac Admin](https://slashtype.co/snippet-packs/it-helpdesk-mac-admin?utm_source=github-packs) | 13 | `/mdmenroll` `/ssoreset` `/vpnfix` `/macupdate` | [Alfred](alfred/it-helpdesk-mac-admin.alfredsnippets) · [JSON](raycast/it-helpdesk-mac-admin.json) · [YAML](espanso/it-helpdesk-mac-admin.yml) · [CSV](csv/it-helpdesk-mac-admin.csv) · [1-click import](https://slashtype.co/app/import?pack=it-helpdesk-mac-admin&utm_source=github-packs) |
+| [Accounting & Finance Ops](https://slashtype.co/snippet-packs/accounting-bookkeeping-finance?utm_source=github-packs) | 13 | `/invdue` `/invlate` `/w9req` `/achinfo` | [Alfred](alfred/accounting-bookkeeping-finance.alfredsnippets) · [JSON](raycast/accounting-bookkeeping-finance.json) · [YAML](espanso/accounting-bookkeeping-finance.yml) · [CSV](csv/accounting-bookkeeping-finance.csv) · [1-click import](https://slashtype.co/app/import?pack=accounting-bookkeeping-finance&utm_source=github-packs) |
 
-Need Alfred `.alfredsnippets` collections? Download any pack directly from [slashtype.co/snippet-packs](https://slashtype.co/snippet-packs?utm_source=github-packs), or convert your own files between Raycast, Alfred, Espanso, TextExpander, aText, and macOS Text Replacements in the browser with zero upload at [slashtype.co/snippet-converter](https://slashtype.co/snippet-converter?utm_source=github-packs).
+Convert your own snippet exports between Raycast, Alfred, Espanso, TextExpander, aText, and macOS Text Replacements in the browser with zero upload at [slashtype.co/snippet-converter](https://slashtype.co/snippet-converter?utm_source=github-packs).
+
+## Migration & Mac Setup Guides
+
+- [Migrate from TextExpander ($39 once vs $60/yr subscription)](https://slashtype.co/migrate-from-textexpander?utm_source=github-packs)
+- [TextExpander for Teams alternative ($240/yr flat for 25 Macs vs $3,000/yr)](https://slashtype.co/textexpander-teams-alternative?utm_source=github-packs)
+- [Sync Raycast snippets across Macs without $96/yr Raycast Pro](https://slashtype.co/raycast-cloud-sync-alternative?utm_source=github-packs)
+- [Mac text expander for Terminal, SSH & Screen Sharing](https://slashtype.co/terminal-and-ssh-snippets-mac?utm_source=github-packs)
+- [Native notarized Espanso GUI alternative for macOS](https://slashtype.co/espanso-mac-gui-alternative?utm_source=github-packs)
 
 ## Sync these snippets across every Mac
 
