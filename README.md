@@ -46,7 +46,7 @@ Convert your own snippet exports between Raycast, Alfred, Espanso, TextExpander,
   brew install --cask founden-bot/slashtype/slashtype
   ```
 - **Direct notarized DMG:** [Download Slashtype for Mac](https://slashtype.co/download/Slashtype.dmg?utm_source=github-packs)
-- **Raycast Store extension:** `raycast://extensions/slashtype/slashtype`
+- **Official Raycast Store extension:** [raycast.com/slashtype/slashtype](https://www.raycast.com/slashtype/slashtype) (`raycast://extensions/slashtype/slashtype`)
 - **Alfred workflow:** [Slashtype.alfredworkflow](https://slashtype.co/download/Slashtype.alfredworkflow?utm_source=github-packs)
 - **Pricing:** Free for 20 snippets on 1 Mac (no card). Unlimited snippets on up to 5 Macs: $39 once for life (no subscription) or $24/year. Flat Team library: $240/year for up to 25 Macs.
 
