@@ -1,0 +1,101 @@
+matches:
+  - trigger: "/prd"
+    label: "One-page PRD skeleton"
+    replace: |
+      # PRD: {cursor}
+      Owner: [Name] | Date: {date}
+      
+      ## Problem & Evidence
+      - 
+      
+      ## Goals & Success Metric
+      - 
+      
+      ## Non-Goals
+      - 
+      
+      ## User Flow & Edge Cases
+      - 
+      
+      ## Rollout & Verification
+      - 
+  - trigger: "/uxinv"
+    label: "User interview invite"
+    replace: |
+      Hi [first name],
+      
+      I am on the product team at [Company] and noticed you recently used [feature]. We are improving [workflow] and would love 20 minutes of your candid feedback (nothing to prepare, and [incentive if applicable]).
+      
+      Pick any slot here: [calendar link].
+      
+      Thanks,
+      [Your name]
+  - trigger: "/custsyn"
+    label: "Customer call synthesis"
+    replace: |
+      Customer Call ({date}) - [Customer / Segment]
+      Top Job to Be Done: {cursor}
+      Current Workaround:
+      Strongest Quote:
+      Friction / Feature Gap:
+      Follow-up Committed:
+  - trigger: "/chlog"
+    label: "Release changelog entry"
+    replace: |
+      ## [Release Title] ({date})
+      **What changed:** {cursor}
+      **Why it matters:** 
+      **How to try it:** 
+  - trigger: "/triage"
+    label: "Bug triage note"
+    replace: "Triage ({date}): Severity [P1/P2/P3] | Affected users: {cursor} | Workaround: [yes/no] | Owner: [Name] | Target milestone: [Sprint]"
+  - trigger: "/decis"
+    label: "Product decision log"
+    replace: |
+      Decision ({date}): {cursor}
+      Decider: [Name]
+      Tradeoff Accepted:
+      What Would Make Us Reverse This:
+  - trigger: "/expbrf"
+    label: "Experiment brief"
+    replace: |
+      Experiment: {cursor}
+      Hypothesis: If we [change], then [metric] will move because [reason].
+      Primary Metric:
+      Guardrail Metrics:
+      Run Window / Sample:
+  - trigger: "/lchk"
+    label: "Launch readiness checklist"
+    replace: |
+      Launch Checklist ({date}):
+      - [ ] Analytics events verified
+      - [ ] Docs and help center updated
+      - [ ] Support team briefed
+      - [ ] Rollback plan tested
+      - [ ] Announcement ready
+  - trigger: "/retro"
+    label: "Sprint retro prompts"
+    replace: |
+      Retro ({date}):
+      - Went well: {cursor}
+      - Slowed us down:
+      - One concrete change for next sprint:
+  - trigger: "/pmno"
+    label: "Say no to feature request (honest)"
+    replace: "Thanks for sharing this context. We are not planning to build [feature] in the next two quarters because we are focused on [priority]. Sharing that plainly so you can plan around it."
+  - trigger: "/pmupd"
+    label: "Stakeholder weekly update"
+    replace: |
+      Product Update ({date}):
+      - Shipped: {cursor}
+      - In progress:
+      - Risks / decisions needed:
+  - trigger: "/uxthx"
+    label: "UX feedback reply"
+    replace: |
+      Hi [first name],
+      
+      Thank you for taking the time to walk us through your workflow today. Your feedback on [specific detail] directly sharpened what we are building next.
+      
+      Best,
+      [Your name]

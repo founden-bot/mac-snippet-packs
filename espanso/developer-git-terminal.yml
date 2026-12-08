@@ -1,0 +1,85 @@
+matches:
+  - trigger: "/gfeat"
+    label: "Conventional feat commit"
+    replace: "git commit -m \"feat({cursor}): \""
+  - trigger: "/gfix"
+    label: "Conventional fix commit"
+    replace: "git commit -m \"fix({cursor}): \""
+  - trigger: "/grebase"
+    label: "Interactive rebase on main"
+    replace: "git fetch origin && git rebase -i origin/main"
+  - trigger: "/gundo"
+    label: "Undo last commit keep changes"
+    replace: "git reset --soft HEAD~1"
+  - trigger: "/gclean"
+    label: "Delete merged local branches"
+    replace: "git branch --merged main | grep -vE \"^(\\*|  main$|  master$)\" | xargs -r git branch -d"
+  - trigger: "/glog"
+    label: "Compact Git graph log"
+    replace: "git log --oneline --graph --decorate -n 20"
+  - trigger: "/prdesc"
+    label: "Pull request description template"
+    replace: |
+      ## Summary
+      - {cursor}
+      
+      ## Root Cause / Context
+      - 
+      
+      ## Verification
+      - [ ] Unit / integration tests pass
+      - [ ] Type-check and lint clean
+      - [ ] Verified locally or on staging
+  - trigger: "/bugrep"
+    label: "Bug report template"
+    replace: |
+      **Environment:** macOS / commit [sha]
+      **Expected:** 
+      **Actual:** 
+      **Steps to reproduce:**
+      1. {cursor}
+      2. 
+      **Logs / trace:**
+      ```
+      
+      ```
+  - trigger: "/curlpost"
+    label: "cURL JSON POST command"
+    replace: |
+      curl -sS -X POST "{clipboard}" \
+        -H "Content-Type: application/json" \
+        -d '{"{cursor}": ""}' | jq .
+  - trigger: "/sshtun"
+    label: "SSH local port forward"
+    replace: "ssh -N -L {cursor}5432:127.0.0.1:5432 user@host"
+  - trigger: "/dprune"
+    label: "Docker disk cleanup"
+    replace: "docker system prune -af --volumes"
+  - trigger: "/portwho"
+    label: "Find process listening on port"
+    replace: "lsof -nP -iTCP:{cursor}3000 -sTCP:LISTEN"
+  - trigger: "/incid"
+    label: "Incident status update"
+    replace: |
+      **Incident Update ({date})**
+      - **Status:** Investigating / Mitigated / Resolved
+      - **Impact:** {cursor}
+      - **Current action:** 
+      - **Next update:** in 30 minutes
+  - trigger: "/adr"
+    label: "Architecture decision record (ADR)"
+    replace: |
+      # ADR: {cursor}
+      Date: {date}
+      Status: Proposed
+      
+      ## Context
+      
+      ## Decision
+      
+      ## Alternatives Considered
+      
+      ## Consequences
+  - trigger: "/crnit"
+    label: "Code review nitpick prefix"
+    replace: "nit (non-blocking): {cursor}"
