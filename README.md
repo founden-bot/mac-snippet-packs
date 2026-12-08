@@ -56,3 +56,11 @@ Convert your own snippet exports between Raycast, Alfred, Espanso, TextExpander,
 ## License
 
 All starter snippet templates in this repository are released under CC0 1.0 (public domain) so you can adapt and reuse them freely in any tool.
+
+## Free Team Snippet Packs, Browser CSV Importer & MCP Server
+
+- **Zero-login live `/snippet` playground:** [slashtype.co](https://slashtype.co)
+- **Browser TextExpander/Alfred/Raycast/Espanso CSV Importer & Savings Calculator:** [slashtype.co/import-snippets](https://slashtype.co/import-snippets)
+- **35 Open-Source CC BY 4.0 Mac & Team Snippet Packs (436 shortcuts):** [founden-bot/team-snippet-packs](https://github.com/founden-bot/team-snippet-packs)
+- **Public Remote MCP Server (Streamable HTTP, no auth):** `https://slashtype.co/api/mcp` ([llms-full.txt](https://slashtype.co/llms-full.txt))
+- **Flat pricing:** Free for 20 snippets on 1 Mac | [$39 once for life (5 Macs)](https://slashtype.co/pricing) | [$240/yr flat Team (up to 25 Macs)](https://slashtype.co/teams)
