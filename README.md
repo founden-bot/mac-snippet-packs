@@ -6,7 +6,17 @@ Ready-to-import text-expander snippet packs for **Slashtype**, **TextExpander**,
 - **Browse all 35 packs with live /snippet playground:** https://slashtype.co/snippet-packs
 - **Public Remote MCP Server (Streamable HTTP, no auth, Official MCP Registry `co.slashtype/slashtype`):** `https://slashtype.co/api/mcp`
 - **Team & AI Pack Repo (with `server.json` & `AGENTS.md`):** https://github.com/founden-bot/team-snippet-packs
-- **Native Mac App (~470 KB Swift, Apple Developer ID notarized):** Free for 20 snippets on 1 Mac, **$39 once for life** (5 Macs), or **$240/yr flat Team** (up to 25 Macs) at https://slashtype.co/teams
+- **Native Mac App (under 600 KB Swift, Apple Developer ID notarized):** Free for 20 snippets on 1 Mac, **$39 once for life** (5 Macs), or **$240/yr flat Team** (up to 25 Macs) at https://slashtype.co/teams
+
+## Switcher, Developer & Team Guides
+
+- **TextExpander alternative ($39 once vs $60/yr):** https://slashtype.co/textexpander-alternative
+- **Magical alternative for Mac (native Mac + Edge/Firefox):** https://slashtype.co/magical-alternative-mac
+- **PhraseExpress alternative for Mac (built-in cloud sync):** https://slashtype.co/phraseexpress-alternative
+- **Developers (Cursor, VS Code, Xcode, Terminal, SSH):** https://slashtype.co/cursor-vscode-xcode-snippets-mac
+- **Support teams (Zendesk, Intercom, Slack — $240/yr flat for 25 Macs):** https://slashtype.co/zendesk-text-expander-mac
+- **Sales teams (HubSpot, Salesforce, Gmail — $240/yr flat for 25 Macs):** https://slashtype.co/hubspot-text-expander-mac
+- **Free Browser Snippet Converter (100% local):** https://slashtype.co/snippet-converter
 
 ## All 35 Packs (436 Shortcuts)
 
