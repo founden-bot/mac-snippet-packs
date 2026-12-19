@@ -110,3 +110,10 @@ Use the same cloud-synced snippet library across macOS, launchers, and browsers:
 - **Epic EHR & Clinical Charting:** [Local-First Text Expander for Epic EHR on Mac](https://slashtype.co/epic-ehr-text-expander-mac)
 - **Real Estate Agents & Brokerages:** [Best Text Expander for Real Estate on Mac](https://slashtype.co/real-estate-text-expander-mac)
 - **Slack on Mac:** [Text Expander for Slack on Mac](https://slashtype.co/slack-text-expander-mac)
+
+## Install Slashtype for Mac (v0.3.4)
+- **Direct notarized `.dmg` (Apple Silicon + Intel):** https://slashtype.co/download/Slashtype.dmg
+- **Homebrew Cask:** `brew install --cask founden-bot/slashtype/slashtype`
+- **Setapp:** https://go.setapp.com/stp1703?refAppID=2256
+- **Zero-login browser importer:** https://slashtype.co/import-snippets
+- **Official MCP Server (`co.slashtype/slashtype` v1.2.0):** `https://slashtype.co/api/mcp`
