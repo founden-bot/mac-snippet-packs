@@ -7,7 +7,7 @@ Ready-to-import text-expander snippet packs for **Slashtype**, **TextExpander**,
 - **Browse all 35 packs with live /snippet playground:** https://slashtype.co/snippet-packs
 - **Public Remote MCP Server (Streamable HTTP, no auth, Official MCP Registry `co.slashtype/slashtype`):** `https://slashtype.co/api/mcp`
 - **Team & AI Pack Repo (with `server.json` & `AGENTS.md`):** https://github.com/founden-bot/team-snippet-packs
-- **Native Mac App (under 600 KB Swift, Apple Developer ID notarized):** Free for 20 snippets on 1 Mac, **$39 once for life** (5 Macs), or **$240/yr flat Team** (up to 25 Macs) at https://slashtype.co/teams
+- **Native Mac App (Swift, Apple Developer ID notarized):** Free for 20 snippets on 1 Mac, **$39 once for life** (5 Macs), or **$240/yr flat Team** (up to 25 Macs) at https://slashtype.co/teams
 
 ## Switcher, Developer & Team Guides
 
@@ -111,7 +111,7 @@ Use the same cloud-synced snippet library across macOS, launchers, and browsers:
 - **Real Estate Agents & Brokerages:** [Best Text Expander for Real Estate on Mac](https://slashtype.co/real-estate-text-expander-mac)
 - **Slack on Mac:** [Text Expander for Slack on Mac](https://slashtype.co/slack-text-expander-mac)
 
-## Install Slashtype for Mac (v0.3.4)
+## Install Slashtype for Mac
 - **Direct notarized `.dmg` (Apple Silicon + Intel):** https://slashtype.co/download/Slashtype.dmg
 - **Homebrew Cask:** `brew install --cask founden-bot/slashtype/slashtype`
 - **Setapp:** https://go.setapp.com/stp1703?refAppID=2256
