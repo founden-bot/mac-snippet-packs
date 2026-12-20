@@ -1,6 +1,6 @@
 # Mac Snippet Packs (35 Free CC BY 4.0 Packs, 436 Shortcuts)
 
-> **Now Live on Setapp & Official Extensions (Dec 2026):** [Slashtype for Mac is live on Setapp](https://setapp.com/apps/slashtype) (full unlimited library included with Setapp), direct download ($39 once for life on 5 Macs, or $240/yr flat for 25-Mac teams at [slashtype.co](https://slashtype.co)), [Official Raycast Store Extension](https://www.raycast.com/slashtype/slashtype), [Alfred Workflow](https://slashtype.co/alfred-snippets), and [open-source Edge & Firefox browser extensions](https://slashtype.co/browser-extension).
+> **Now Live on Setapp & Official Extensions (Dec 2026):** [Slashtype for Mac is live on Setapp](https://slashtype.co/setapp?utm_source=github-mac-snippet-packs&utm_medium=readme&utm_campaign=mac-editions) (standalone purchase for up to 3 Macs), direct download ($39 once for life on 5 Macs, or $240/yr flat for 25-Mac teams at [slashtype.co](https://slashtype.co)), [Official Raycast Store Extension](https://www.raycast.com/slashtype/slashtype), [Alfred Workflow](https://slashtype.co/alfred-snippets), and [open-source Edge & Firefox browser extensions](https://slashtype.co/browser-extension).
 Ready-to-import text-expander snippet packs for **Slashtype**, **TextExpander**, **Raycast**, **Alfred**, **Espanso**, and **aText**.
 
 - **Convert your own TextExpander / Alfred / Raycast / Espanso export in the browser (no login):** https://slashtype.co/import-snippets
@@ -114,6 +114,6 @@ Use the same cloud-synced snippet library across macOS, launchers, and browsers:
 ## Install Slashtype for Mac
 - **Direct notarized `.dmg` (Apple Silicon + Intel):** https://slashtype.co/download/Slashtype.dmg
 - **Homebrew Cask:** `brew install --cask founden-bot/slashtype/slashtype`
-- **Setapp:** https://go.setapp.com/stp1703?refAppID=2256
+- **Setapp:** https://slashtype.co/setapp?utm_source=github-mac-snippet-packs&utm_medium=readme&utm_campaign=mac-editions
 - **Zero-login browser importer:** https://slashtype.co/import-snippets
 - **Official MCP Server (`co.slashtype/slashtype` v1.2.0):** `https://slashtype.co/api/mcp`
