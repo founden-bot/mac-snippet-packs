@@ -131,3 +131,9 @@ slashtype-convert my-export.csv --to slashtype -o slashtype.json --seats 10
 
 - **Zero-upload browser paste/drop converter:** [slashtype.co/snippet-converter](https://slashtype.co/snippet-converter?utm_source=github-repos)
 - **Sync unlimited snippets across Macs & Windows:** **$39 once** (Personal, 5 computers), **$99/yr Team Starter** (10 computers through 31 March 2027), or **$240/yr Team** (25 computers) at [slashtype.co/pricing](https://slashtype.co/pricing?utm_source=github-repos)
+
+### Localized Guides (日本語 · 한국어 · Deutsch · Français · Español · Nederlands)
+
+- **日本語:** [PhraseExpress代替](https://slashtype.co/ja/phraseexpress-alternative?utm_source=github-mac-packs) · [Text Blaze代替](https://slashtype.co/ja/text-blaze-alternative?utm_source=github-mac-packs) · [TextExpander代替](https://slashtype.co/ja/textexpander-mac?utm_source=github-mac-packs)
+- **한국어:** [TextExpander 대안](https://slashtype.co/ko/textexpander-alternative-mac?utm_source=github-mac-packs) · [Windows 상용구 입력기](https://slashtype.co/ko/windows-text-expander?utm_source=github-mac-packs)
+- **Europe:** [DE Text Blaze](https://slashtype.co/de/text-blaze-alternative?utm_source=github-mac-packs) · [FR PhraseExpress](https://slashtype.co/fr/alternative-phraseexpress?utm_source=github-mac-packs) · [ES PhraseExpress](https://slashtype.co/es/alternativa-phraseexpress?utm_source=github-mac-packs) · [NL PhraseExpress](https://slashtype.co/nl/phraseexpress-alternatief?utm_source=github-mac-packs)
