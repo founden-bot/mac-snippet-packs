@@ -117,3 +117,17 @@ Use the same cloud-synced snippet library across macOS, launchers, and browsers:
 - **Setapp:** https://slashtype.co/setapp?utm_source=github-mac-snippet-packs&utm_medium=readme&utm_campaign=mac-editions
 - **Zero-login browser importer:** https://slashtype.co/import-snippets
 - **Official MCP Server (`co.slashtype/slashtype` v1.2.0):** `https://slashtype.co/api/mcp`
+
+
+## Terminal CLI Converter & Vertical Snippet Packs (`slashtype-convert`)
+
+Convert TextExpander CSV, Raycast JSON, Espanso YAML, Alfred `.alfredsnippets`, and macOS `.plist` files 100% locally (zero uploads) or export 8 ready-to-use vertical packs (127 shortcuts for support macros, zero-PHI clinical SOAP notes, recruiting, Git/CLI, SQL, DevOps, AI prompts, and sales):
+
+```bash
+brew install founden-bot/slashtype/slashtype-convert
+slashtype-convert --list-packs
+slashtype-convert my-export.csv --to slashtype -o slashtype.json --seats 10
+```
+
+- **Zero-upload browser paste/drop converter:** [slashtype.co/snippet-converter](https://slashtype.co/snippet-converter?utm_source=github-repos)
+- **Sync unlimited snippets across Macs & Windows:** **$39 once** (Personal, 5 computers), **$99/yr Team Starter** (10 computers through 31 March 2027), or **$240/yr Team** (25 computers) at [slashtype.co/pricing](https://slashtype.co/pricing?utm_source=github-repos)
