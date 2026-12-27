@@ -5,7 +5,7 @@ Ready-to-import text-expander snippet packs for **Slashtype**, **TextExpander**,
 
 - **Convert your own TextExpander / Alfred / Raycast / Espanso export in the browser (no login):** https://slashtype.co/import-snippets
 - **Browse all 35 packs with live /snippet playground:** https://slashtype.co/snippet-packs
-- **What 20 text expanders cost, how many computers a licence covers and how they sync (each price read on the maker's own page, 27 Dec 2026, CSV and JSON):** https://github.com/founden-bot/mac-text-expander-benchmarks-2027
+- **What 21 text expanders cost, how many computers a licence covers and how they sync (each price read on the maker's own page, 27 Dec 2026, CSV and JSON):** https://github.com/founden-bot/mac-text-expander-benchmarks-2027
 - **Public Remote MCP Server (Streamable HTTP, no auth, Official MCP Registry `co.slashtype/slashtype`):** `https://slashtype.co/api/mcp`
 - **Team & AI Pack Repo (with `server.json` & `AGENTS.md`):** https://github.com/founden-bot/team-snippet-packs
 - **Native Mac App (Swift, Apple Developer ID notarized):** Free for 20 snippets on 1 Mac, **$39 once for life** (5 Macs), or **$240/yr flat Team** (up to 25 Macs) at https://slashtype.co/teams
@@ -19,6 +19,18 @@ Ready-to-import text-expander snippet packs for **Slashtype**, **TextExpander**,
 - **Support teams (Zendesk, Intercom, Slack — $240/yr flat for 25 Macs):** https://slashtype.co/zendesk-text-expander-mac
 - **Sales teams (HubSpot, Salesforce, Gmail — $240/yr flat for 25 Macs):** https://slashtype.co/hubspot-text-expander-mac
 - **Free Browser Snippet Converter (100% local):** https://slashtype.co/snippet-converter
+
+## Which text expander to put these packs in
+
+Every pack comes as a file for Slashtype, TextExpander, Raycast, Alfred, Espanso and aText. We make Slashtype; these are the short answers, with every price read on the maker's own page in our [comparison of 21 text expanders](https://founden-bot.github.io/mac-text-expander-benchmarks-2027/).
+
+- **Without a subscription, on several computers:** Slashtype, $39 once for up to 5, Mac and Windows mixed, sync built in. Free for 20 snippets without an account.
+- **Without a subscription, on one Mac:** TypeFire (free) or TypeSnap ($17.99 once).
+- **With formatted text or pictures:** aText, $29.99 once per system.
+- **Free on Mac, Windows and Linux:** Espanso, set up in text files.
+- **Instead of Magical:** it only works in the browser. In every app of a Mac: Slashtype or TypeFire. Only in Chrome: Text Blaze.
+- **Instead of PhraseExpress ($99.95 once for work, Windows or Mac):** Slashtype covers both systems for $39 once. PhraseExpress is stronger at forms, Word documents and macros.
+- **Staying with TextExpander ($60 a year):** right when a team needs permissions, menus or scripts.
 
 ## All 35 Packs (436 Shortcuts)
 
