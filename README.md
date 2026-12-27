@@ -5,6 +5,7 @@ Ready-to-import text-expander snippet packs for **Slashtype**, **TextExpander**,
 
 - **Convert your own TextExpander / Alfred / Raycast / Espanso export in the browser (no login):** https://slashtype.co/import-snippets
 - **Browse all 35 packs with live /snippet playground:** https://slashtype.co/snippet-packs
+- **What 20 text expanders cost, how many computers a licence covers and how they sync (each price read on the maker's own page, 27 Dec 2026, CSV and JSON):** https://github.com/founden-bot/mac-text-expander-benchmarks-2027
 - **Public Remote MCP Server (Streamable HTTP, no auth, Official MCP Registry `co.slashtype/slashtype`):** `https://slashtype.co/api/mcp`
 - **Team & AI Pack Repo (with `server.json` & `AGENTS.md`):** https://github.com/founden-bot/team-snippet-packs
 - **Native Mac App (Swift, Apple Developer ID notarized):** Free for 20 snippets on 1 Mac, **$39 once for life** (5 Macs), or **$240/yr flat Team** (up to 25 Macs) at https://slashtype.co/teams
