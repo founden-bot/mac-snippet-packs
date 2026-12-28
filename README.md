@@ -10,6 +10,13 @@ Ready-to-import text-expander snippet packs for **Slashtype**, **TextExpander**,
 - **Team & AI Pack Repo (with `server.json` & `AGENTS.md`):** https://github.com/founden-bot/team-snippet-packs
 - **Native Mac App (Swift, Apple Developer ID notarized):** Free for 20 snippets on 1 Mac, **$39 once for life** (5 Macs), or **$240/yr flat Team** (up to 25 Macs) at https://slashtype.co/teams
 
+## Live Browser Preview, [Blank] Personalizer & Shareable Pack Links
+
+- **Browse & filter all 36 role libraries (499 CC BY 4.0 shortcuts):** https://slashtype.co/snippet-packs
+- **Customize [blanks], test live `/keyword` + Tab expansion, and share a link with teammates:** https://slashtype.co/share
+- **Raw Markdown & JSON feeds for AI assistants (Perplexity, Claude, DuckAssist, Exa) and scripts:** `https://slashtype.co/api/snippet-packs/<slug>/markdown` and `https://slashtype.co/api/snippet-packs/<slug>/json`
+- **Public MCP server (`https://slashtype.co/api/mcp`, no auth):** includes `create_shareable_snippet_pack` to mint compact ~200-char `/share?d=...` links with pre-filled team details.
+
 ## Switcher, Developer & Team Guides
 
 - **TextExpander alternative ($39 once vs $60/yr):** https://slashtype.co/textexpander-alternative
