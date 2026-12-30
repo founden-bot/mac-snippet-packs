@@ -1,5 +1,8 @@
 # Mac Snippet Packs (35 Free CC BY 4.0 Packs, 436 Shortcuts)
 
+
+> **New Year 2027 offer (through January 31, 2027):** [Slashtype Personal Lifetime is **$19 once**](https://slashtype.co/deal/newyear?utm_source=github) instead of $39 (code `NEWYEAR27` applied automatically) — unlimited snippets across up to 5 Mac & Windows computers, no subscription. Teams: **$99/yr flat** for up to 10 computers ([Team Starter](https://slashtype.co/pricing?plan=team_starter_year&utm_source=github#plans)).
+
 > **Now Live on Setapp & Official Extensions (Dec 2026):** [Slashtype for Mac is live on Setapp](https://slashtype.co/setapp?utm_source=github-mac-snippet-packs&utm_medium=readme&utm_campaign=mac-editions) (standalone purchase for up to 3 Macs), direct download ($39 once for life on 5 Macs, or $240/yr flat for 25-Mac teams at [slashtype.co](https://slashtype.co)), [Official Raycast Store Extension](https://www.raycast.com/slashtype/slashtype), [Alfred Workflow](https://slashtype.co/alfred-snippets), and [open-source Edge & Firefox browser extensions](https://slashtype.co/browser-extension).
 Ready-to-import text-expander snippet packs for **Slashtype**, **TextExpander**, **Raycast**, **Alfred**, **Espanso**, and **aText**.
 
